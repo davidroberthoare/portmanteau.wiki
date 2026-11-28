@@ -1,0 +1,55 @@
+# Settings and themes
+
+Open Settings with the cog at the bottom of the rail. It has three tabs.
+
+## Preferences
+
+![Preferences](images/view-settings-0.png)
+
+- **Writing**: spell-checking on or off.
+- **Software updates**: check for updates automatically (at most once a day, at startup), or press **Check now**. The check only asks GitHub for the newest version number; nothing about you or your projects is sent. When a new version is out you can install it from the update panel.
+- **Interface text size**: Standard, Large or Larger. This scales the app's own text, not your manuscript.
+- **Spelling language**: which dictionary to use.
+- **Workspace**: show or hide the binder and inspector in Write.
+
+## Display
+
+![Display](images/view-settings-1.png)
+
+The default styles new projects start from, next to a live preview of how a manuscript looks. See [Styles and formats](Styles-and-Formats).
+
+## Appearance: themes
+
+![Appearance](images/view-settings-2.png)
+
+Themes change how the **app** looks, never your exports.
+
+- Pick one from the dropdown. Built-ins: **Light, Dark, Colourful, Monochrome, Cobalt, Solarized Light, Solarized Dark, Nord, Dracula, One Dark** and **Monokai**.
+- **Duplicate** makes an editable copy of the selected theme. Built-in themes are read-only; your copies can be recoloured freely.
+- In the editor, every colour has a short description of where it is used, and the **preview** on the right updates as you change it.
+- The **Global** sliders at the top (hue, saturation, lightness) shift every colour at once. They start at zero each time; only the resulting colours are kept.
+- Themes also colour parts of the page you write on: chapter headings, scene headings, character names, links, find highlights and the page itself.
+
+### Sharing a theme
+
+- **Export…** saves the theme as a small `.json` file you can send to someone.
+- **Import…** adds a theme file from someone else.
+- Your themes are just files in a `themes` folder beside the app's settings (the folder's location is shown on the Appearance tab), so you can also copy a file in by hand. A file that can't be read is skipped, and the Appearance tab says why.
+
+### Making a theme file by hand
+
+A theme file looks like this. Any colour you leave out takes the Light theme's value.
+
+```json
+{
+  "name": "My theme",
+  "colors": {
+    "bg": "#f4f5f6",
+    "panel": "#f8f8f9",
+    "text": "#282b30",
+    "accent": "#366862"
+  }
+}
+```
+
+The colour names (such as `bg`, `panel`, `raised`, `hover`, `border`, `text`, `muted`, `accent`, `accent_soft`, `on_accent`, `folder`, `success`, `info`, `danger`, `special`, `warning`, `paper`, `paper_text`, `heading`, `scene_heading`, `character`, `find_match`, `find_current`) are listed, with descriptions, in the editor. Colours are `#rrggbb`, or `#rrggbbaa` when you want transparency (used by the find highlights).
