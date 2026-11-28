@@ -19,4 +19,5 @@
 
 - [Styles and formats](Styles-and-Formats)
 - [Importing your work](Importing-Your-Work)
+- [Languages and translating](Languages-and-Translating)
 - [Keyboard shortcuts](Keyboard-Shortcuts)

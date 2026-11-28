@@ -26,4 +26,5 @@ Portmanteau is a writing studio for novels, screenplays, TV scripts and stage pl
 
 - **[Styles and formats](Styles-and-Formats)**: how fonts, sizes and indents are controlled for each kind of document.
 - **[Importing your work](Importing-Your-Work)**: bringing in Word, Final Draft, Fountain or plain text files.
+- **[Languages and translating](Languages-and-Translating)**: using Portmanteau in French or Spanish, and adding or correcting a language.
 - **[Keyboard shortcuts](Keyboard-Shortcuts)**

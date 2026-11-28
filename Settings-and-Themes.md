@@ -9,7 +9,8 @@ Open Settings with the cog at the bottom of the rail. It has three tabs.
 - **Writing**: spell-checking on or off.
 - **Software updates**: check for updates automatically (at most once a day, at startup), or press **Check now**. The check only asks GitHub for the newest version number; nothing about you or your projects is sent. When a new version is out you can install it from the update panel.
 - **Interface text size**: Standard, Large or Larger. This scales the app's own text, not your manuscript.
-- **Spelling language**: which dictionary to use.
+- **Interface language**: the language of menus and messages; also **Import…**, **Export template…** and **Export this language…** for translators. See [Languages and translating](Languages-and-Translating).
+- **Spelling language**: which dictionary to use. Choosing French or Spanish as the interface language switches this to match.
 - **Workspace**: show or hide the binder and inspector in Write.
 
 ## Display
