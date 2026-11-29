@@ -11,7 +11,7 @@ Only the **interface** is translated. Your own writing, your project data and ev
 - **First launch.** Portmanteau reads your computer's language (or your browser's, in the web version) and uses the closest language it has, so French Canadian finds French. If your language isn't available, a small **Choose your language** window asks instead. You only see it once.
 - **Any time later.** Settings › Preferences › **Interface language**. The change applies immediately.
 - **The welcome project** is translated too. If you change language while it is still untouched, it is rebuilt in the new language.
-- **Spelling.** Choosing French or Spanish also switches the spelling dictionary to match. English keeps whichever English you already use (US or UK). You can still change **Spelling language** separately afterwards.
+- **Spelling.** Choosing French or Spanish also switches the spelling dictionary to match. English keeps whichever English you already use (Canada, US or UK); a new install starts with Canadian English. You can still change **Spelling language** separately afterwards.
 
 Anything not yet translated stays in English, so a half-finished language is perfectly usable.
 

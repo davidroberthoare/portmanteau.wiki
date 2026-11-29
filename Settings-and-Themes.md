@@ -10,14 +10,22 @@ Open Settings with the cog at the bottom of the rail. It has three tabs.
 - **Software updates**: check for updates automatically (at most once a day, at startup), or press **Check now**. The check only asks GitHub for the newest version number; nothing about you or your projects is sent. When a new version is out you can install it from the update panel.
 - **Interface text size**: Standard, Large or Larger. This scales the app's own text, not your manuscript.
 - **Interface language**: the language of menus and messages; also **Import…**, **Export template…** and **Export this language…** for translators. See [Languages and translating](Languages-and-Translating).
-- **Spelling language**: which dictionary to use. Choosing French or Spanish as the interface language switches this to match.
+- **Spelling language**: which dictionary to use. New installs start with **English (Canada)** (the other choices are English (US), English (UK), French and Spanish). Choosing French or Spanish as the interface language switches this to match.
 - **Workspace**: show or hide the binder and inspector in Write.
 
 ## Display
 
 ![Display](images/view-settings-1.png)
 
-The default styles new projects start from, next to a live preview of how a manuscript looks. See [Styles and formats](Styles-and-Formats).
+The **Writing styles** the new projects start from, next to a live preview of how a manuscript looks. Pick the kind of manuscript (novel, film, TV, stage) and a style, and set its look. For each style you also choose:
+
+- **Enter →**: which style the next paragraph gets when you press Enter (or *Repeat current*);
+- **All caps**, **Bold**, **Italic**, **Underline**, **Strikethrough**: the style's text look, in the editor, the preview and every export;
+- for the script formats, the **page margins**.
+
+The **Editing** switch at the top of Display chooses between the new-project defaults and **This project** (the open project's own styles, including ones imported with a Word file).
+
+The Compile screen has its own settings for each output format and does not use *Enter →* from here. **Reset defaults** restores every style, in every kind of manuscript, to the industry standard. See [Styles and formats](Styles-and-Formats).
 
 ## Appearance: themes
 
