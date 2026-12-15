@@ -1,5 +1,15 @@
 # Getting started
 
+## Installing
+
+Download the file for your system from the Releases page.
+
+- **Mac:** open the `.dmg` and drag **Portmanteau** onto the **Applications** shortcut, then open it from Applications. The first time, macOS warns that it can't verify the developer (the app isn't signed with a paid Apple certificate). Right-click the app, choose **Open**, then **Open** again; or use **System Settings > Privacy & Security > Open Anyway**. Run it from Applications rather than from the disk image or a download folder, or the in-app update can't replace it.
+- **Windows:** unzip it anywhere you can write to and run `portmanteau.exe`. If SmartScreen says "Windows protected your PC", choose **More info > Run anyway**.
+- **Linux:** unpack the `.tar.gz` anywhere you can write to and run `portmanteau`.
+
+When a new version is out, an **Update available** button appears in the top bar (or use **Help > Check for Updates…**); it downloads, checks and installs the new version from inside the app.
+
 ## Your first launch
 
 The first time you open Portmanteau it shows a small **welcome project**: instructions plus a sample of each kind of document. It is held in memory, so feel free to click around and change things. Use **File > Save As** (Ctrl+S) when you want to keep a project of your own.
@@ -23,12 +33,17 @@ You can hide the binder and inspector from the View menu, and **Focus mode (F11)
 
 Everything is under the **File** menu: new project, Open project…, Open recent, Save, Save As, Import…, and (for sharing or backing up) **Export project as zip…** and **Open project zip…**.
 
-A saved project is a **folder** ending in `.portmanteau`. Inside are small readable files: one per document, plus the project's settings and any pictures or research files you attached. You can back it up, copy it or put it in a synced folder like any other folder.
+A new novel starts with a **Copyright** page and **Dedication** in Front Matter and **Acknowledgements** and **About the author** in Back Matter, each with `[blanks]` to fill in. They are ordinary documents: edit them or delete the ones you don't want. Only Copyright is printed until you tick **Include in compile** on the others.
+
+A new film, TV or stage project starts with **Scene One**: an opening transition (`FADE IN:`), a scene heading (`INT. ROOM - DAY`) and an action line (`WE OPEN ON...`) to write over.
+
+A saved project is a **folder** ending in `.portmanteau`. Inside are small readable files: one per document, named after its title (in any language) and holding its text one paragraph to a line, so you can open it in any text editor or compare versions with git, plus the project's settings and any pictures or research files you attached. You can back it up, copy it or put it in a synced folder like any other folder.
 
 ## How saving works (please read this one)
 
 - **Nothing is written over your project unless you say so.** Press **Ctrl+S** (File > Save). This is deliberate: a change you decide you don't want never reaches your file.
-- **Quitting asks.** If you close the window with unsaved changes you are asked: Save, Don't save, or Cancel.
+- **Quitting asks.** If you close the window with unsaved changes you are asked: Save, Don't save, or Cancel. Starting a new project or opening another one asks the same question when the open project has unsaved changes.
+- **It remembers where you were.** Reopening a saved project returns you to the screen, document, zoom, Paged/Continuous choice, inspector tab and cursor position you left.
 - **There is a safety copy.** While you have unsaved changes, Portmanteau keeps a copy of your project off to the side, refreshed every two minutes. If the app stops unexpectedly, the next launch offers to bring those changes back. Saving, or choosing Don't save, removes the copy.
 - **Checkpoints and snapshots** are different again: they are saved *versions* inside your project. See [Versions](Versions-Checkpoints-and-Snapshots).
 
